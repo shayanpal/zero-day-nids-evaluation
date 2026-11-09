@@ -1,0 +1,52 @@
+Release,Held-out family,Method,Seeds,k range,Mean pairwise Jaccard
+2017 orig.,Botnet,GA,5,14-16,0.20
+2017 orig.,Botnet,MI (same k),5,14-16,0.92
+2017 orig.,Botnet,RF importance (same k),5,14-16,0.74
+2017 orig.,BruteForce,GA,5,16-22,0.18
+2017 orig.,BruteForce,MI (same k),5,16-22,0.85
+2017 orig.,BruteForce,RF importance (same k),5,16-22,0.82
+2017 orig.,DDoS,GA,5,9-24,0.19
+2017 orig.,DDoS,MI (same k),5,9-24,0.63
+2017 orig.,DDoS,RF importance (same k),5,9-24,0.55
+2017 orig.,DoS,GA,5,12-28,0.20
+2017 orig.,DoS,MI (same k),5,12-28,0.65
+2017 orig.,DoS,RF importance (same k),5,12-28,0.54
+2017 orig.,PortScan,GA,5,11-17,0.21
+2017 orig.,PortScan,MI (same k),5,11-17,0.79
+2017 orig.,PortScan,RF importance (same k),5,11-17,0.69
+2017 orig.,WebAttack,GA,5,6-8,0.26
+2017 orig.,WebAttack,MI (same k),5,6-8,0.79
+2017 orig.,WebAttack,RF importance (same k),5,6-8,0.42
+2017 corr.,Botnet,GA,5,6-12,0.07
+2017 corr.,Botnet,MI (same k),5,6-12,0.73
+2017 corr.,Botnet,RF importance (same k),5,6-12,0.33
+2017 corr.,BruteForce,GA,5,4-14,0.06
+2017 corr.,BruteForce,MI (same k),5,4-14,0.57
+2017 corr.,BruteForce,RF importance (same k),5,4-14,0.42
+2017 corr.,DDoS,GA,5,6-9,0.11
+2017 corr.,DDoS,MI (same k),5,6-9,0.83
+2017 corr.,DDoS,RF importance (same k),5,6-9,0.63
+2017 corr.,DoS,GA,5,4-12,0.09
+2017 corr.,DoS,MI (same k),5,4-12,0.55
+2017 corr.,DoS,RF importance (same k),5,4-12,0.31
+2017 corr.,PortScan,GA,5,3-9,0.11
+2017 corr.,PortScan,MI (same k),5,3-9,0.65
+2017 corr.,PortScan,RF importance (same k),5,3-9,0.49
+2017 corr.,WebAttack,GA,5,5-11,0.05
+2017 corr.,WebAttack,MI (same k),5,5-11,0.75
+2017 corr.,WebAttack,RF importance (same k),5,5-11,0.40
+2018,Botnet,GA,5,10-15,0.17
+2018,Botnet,MI (same k),5,10-15,0.81
+2018,Botnet,RF importance (same k),5,10-15,0.61
+2018,BruteForce,GA,5,15-21,0.21
+2018,BruteForce,MI (same k),5,15-21,0.85
+2018,BruteForce,RF importance (same k),5,15-21,0.57
+2018,DDoS,GA,5,8-23,0.18
+2018,DDoS,MI (same k),5,8-23,0.60
+2018,DDoS,RF importance (same k),5,8-23,0.46
+2018,DoS,GA,5,11-24,0.16
+2018,DoS,MI (same k),5,11-24,0.67
+2018,DoS,RF importance (same k),5,11-24,0.50
+2018,WebAttack,GA,5,4-10,0.17
+2018,WebAttack,MI (same k),5,4-10,0.76
+2018,WebAttack,RF importance (same k),5,4-10,0.63

@@ -1,0 +1,19 @@
+Release,Model,Variant,Unseen @1%,Delta (pts),Training rows,p (Holm),95% bootstrap CI
+2017 orig.,RF,removed before the split (reference),0.429,,125097,,
+2017 orig.,RF,removed from training data only,0.415,-1.4,125217,0.535,"[-4.2, +1.8]"
+2017 orig.,RF,not removed,0.420,-0.9,125224,0.535,"[-3.1, +1.0]"
+2017 orig.,ENS,removed before the split (reference),0.466,,125097,,
+2017 orig.,ENS,removed from training data only,0.461,-0.5,125217,0.116,"[-1.4, +0.4]"
+2017 orig.,ENS,not removed,0.459,-0.6,125224,0.103,"[-1.5, +0.2]"
+2017 corr.,RF,removed before the split (reference),0.737,,121444,,
+2017 corr.,RF,removed from training data only,0.789,+5.3,122034,0.745,"[-4.8, +17.8]"
+2017 corr.,RF,not removed,0.789,+5.3,122034,0.745,"[-5.0, +17.3]"
+2017 corr.,ENS,removed before the split (reference),0.777,,121444,,
+2017 corr.,ENS,removed from training data only,0.841,+6.4,122034,0.745,"[-3.3, +18.0]"
+2017 corr.,ENS,not removed,0.841,+6.4,122034,0.745,"[-3.1, +17.9]"
+2018,RF,removed before the split (reference),0.532,,127908,,
+2018,RF,removed from training data only,0.559,+2.7,128478,0.828,"[-2.4, +11.4]"
+2018,RF,not removed,0.559,+2.7,128484,0.828,"[-6.3, +9.6]"
+2018,ENS,removed before the split (reference),0.587,,127908,,
+2018,ENS,removed from training data only,0.656,+6.9,128478,0.631,"[-1.0, +21.1]"
+2018,ENS,not removed,0.652,+6.4,128484,0.631,"[-1.5, +21.0]"

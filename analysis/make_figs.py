@@ -1,5 +1,4 @@
 import os
-import sys
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -8,10 +7,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 from scipy import stats
 
-# Usage: python make_figs.py [results_dir] [out_dir]   (defaults: ../results, ../figures)
 BASE = os.path.dirname(os.path.abspath(__file__))
-DATA = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BASE, "..", "results")
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BASE, "..", "figures")
+DATA, OUT = os.path.join(BASE, "data"), os.path.join(BASE, "out")
 os.makedirs(OUT, exist_ok=True)
 
 INK, INK2, GRID, SURF = "#1f1f1e", "#5f5e5a", "#e4e3df", "#ffffff"
@@ -69,7 +66,7 @@ for i, (t, d) in enumerate(steps):
     if i < len(steps) - 1:
         ax.annotate("", xy=(x + w + gap - 0.15, 10.2), xytext=(x + w + 0.15, 10.2),
                     arrowprops=dict(arrowstyle="-|>", color=INK2, lw=0.8, mutation_scale=7))
-ax.text(50, -2.6, "Steps 3-5 repeat for every held-out family and 5 seeds; each pitfall changes exactly one step.",
+ax.text(50, -2.6, "Steps 3-5 repeat for every held-out family and 10 seeds; each pitfall changes exactly one step.",
         ha="center", fontsize=6.8, color=INK2, style="italic")
 save(fig, "fig1_protocol")
 
@@ -97,11 +94,11 @@ for ax, (ds, title) in zip(axes, REL):
     ax.set_ylabel("Detection at 1% FPR")
     style(ax)
 axes[0].legend(ncol=5, loc="upper right", bbox_to_anchor=(1.0, 1.32), fontsize=7.5, handlelength=1.2)
-axes[-1].set_xlabel("Held-out (unseen) family, sorted by ENS detection (bars: mean of 5 seeds; dots: single seeds)")
+axes[-1].set_xlabel("Held-out (unseen) family, sorted by ENS detection (bars: mean of 10 seeds; dots: single seeds)")
 fig.tight_layout(h_pad=1.2)
 save(fig, "fig2_per_family")
 
-# ---------------- Figure 4: known vs unseen by feature-selection method ----------------
+# ---------------- Figure 3: known vs unseen by feature-selection method ----------------
 methods = [("all", "All features"), ("ga", "GA"), ("mi", "MI"), ("rfimp", "RF importance")]
 fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.7), sharey=True)
 for ax, (ds, title) in zip(axes, REL):
@@ -126,9 +123,9 @@ for ax, (ds, title) in zip(axes, REL):
 axes[0].set_ylabel("ENS detection at 1% FPR")
 axes[0].legend(loc="lower left", fontsize=7, handletextpad=0.3)
 fig.tight_layout(w_pad=0.8)
-save(fig, "fig4_feature_selection")
+save(fig, "fig3_feature_selection")
 
-# ---------------- Figure 3: AUROC vs detection at 1% FPR ----------------
+# ---------------- Figure 4: AUROC vs detection at 1% FPR ----------------
 fig, ax = plt.subplots(figsize=(3.5, 3.3))
 ax.plot([0.6, 1], [0.6, 1], color="#c9c8c2", lw=1.0, ls="--", zorder=1)
 ax.fill_between([0.9, 1.01], -0.02, 0.3, color="#f3f2ee", zorder=0, lw=0)
@@ -152,5 +149,5 @@ ax.set_ylabel("Detection at 1% FPR")
 ax.xaxis.grid(True, color=GRID, lw=0.6)
 style(ax)
 ax.legend(loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=6.4, handletextpad=0.2, title="RF, XGB, ENS per held-out family", title_fontsize=6.2, alignment="left")
-save(fig, "fig3_auroc_vs_fpr")
+save(fig, "fig4_auroc_vs_fpr")
 print("saved to", OUT)

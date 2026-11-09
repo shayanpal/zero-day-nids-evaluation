@@ -17,7 +17,7 @@ MODELS = ["RF", "XGB", "ENS", "IF", "CASCADE"]
 FS = [("all", "All features"), ("noshortcut", "No shortcut fields"), ("ga", "GA (per fold)"),
       ("mi", "MI (per fold)"), ("rfimp", "RFimp (per fold)"), ("ga_seen", "GA (saw all families)"),
       ("mi_seen", "MI (saw all families)"), ("rfimp_seen", "RFimp (saw all families)"),
-      ("ga_global", "Thesis GA")]
+      ("ga_global", "Prior-pipeline GA")]
 
 
 def ci(x):
@@ -65,8 +65,8 @@ for ds, title in REL:
             u = q[q.role == "unseen"].set_index("seed")
             kn = q[q.role == "known"].groupby("seed").det_fpr1.mean()
             row = {"Held-out family": fam, "Model": m}
-            for s in range(5):
-                row[f"seed {s}"] = f"{u.det_fpr1.get(s, np.nan):.3f}"
+            seeds = sorted(r.seed.unique())
+            row[f"Per seed ({seeds[0]}-{seeds[-1]})"] = " ".join(f"{u.det_fpr1.get(s, np.nan):.2f}" for s in seeds)
             row["Mean ± 95% CI"] = fmt(*ci(u.det_fpr1))
             row["AUROC"] = f"{u.auroc.mean():.3f}"
             row["Known families"] = f"{kn.mean():.3f}"
@@ -145,5 +145,5 @@ for ds, title in REL:
                              "Unseen @1%": fmt(*ci(u.det_fpr1.mean())), "Unseen @0.1%": fmt(*ci(u.det_fpr01.mean())),
                              "Known @1%": fmt(*ci(kn.det_fpr1.mean())), "Known @0.1%": fmt(*ci(kn.det_fpr01.mean())),
                              "Test FPR @0.1%": f"{q[q.role == 'unseen'].test_fpr01.mean():.4f}"})
-write(pd.DataFrame(rows), "S5_all_configs", "S5: mean detection over held-out families (mean ± 95% CI over 5 seeds)")
+write(pd.DataFrame(rows), "S5_all_configs", f"S5: mean detection over held-out families (mean ± 95% CI over {R[REL[0][0]].seed.nunique()} seeds)")
 print("done ->", OUT)

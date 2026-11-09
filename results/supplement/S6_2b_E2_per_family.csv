@@ -1,0 +1,18 @@
+Release,Held-out family (ENS),Before split,Training only,Not removed,Seeds where |before split - not removed| > 0.5
+2017 orig.,Botnet,0.000,0.001,0.000,0
+2017 orig.,BruteForce,0.247,0.236,0.236,0
+2017 orig.,DDoS,0.679,0.658,0.655,0
+2017 orig.,DoS,0.911,0.910,0.913,0
+2017 orig.,PortScan,0.030,0.030,0.028,0
+2017 orig.,WebAttack,0.927,0.932,0.922,0
+2017 corr.,Botnet,0.754,0.945,0.945,1
+2017 corr.,BruteForce,0.282,0.313,0.313,0
+2017 corr.,DDoS,1.000,1.000,1.000,0
+2017 corr.,DoS,0.991,0.989,0.989,0
+2017 corr.,PortScan,0.842,0.838,0.838,0
+2017 corr.,WebAttack,0.794,0.961,0.961,1
+2018,Botnet,0.006,0.005,0.005,0
+2018,BruteForce,0.610,0.983,0.975,2
+2018,DDoS,0.963,0.969,0.969,0
+2018,DoS,0.868,0.865,0.855,0
+2018,WebAttack,0.489,0.457,0.456,0

@@ -1,0 +1,22 @@
+dataset,comparison,model,A,B,delta_pts,t_ci_pts,boot_lo_pts,boot_hi_pts,dz,p_t,n_seeds,seeds_positive,known_global,known_none,known_trainonly,n_Botnet,n_BruteForce,n_DDoS,n_DoS,n_PortScan,n_WebAttack,p_holm
+cic2017,trainonly - global,RF,0.4154,0.4295,-1.4039,3.03,-4.1571,1.8798,-0.5753,0.2677,5.0,2.0,,,,,,,,,,0.5354
+cic2017,none - global,RF,0.4204,0.4295,-0.9052,2.4196,-3.2446,0.9842,-0.4645,0.3576,5.0,2.0,,,,,,,,,,0.5354
+cic2017,known-family detection,RF,,,,,,,,,,,0.9992,0.9992,0.9992,,,,,,,
+cic2017,trainonly - global,ENS,0.4611,0.4656,-0.4501,0.4119,-1.4007,0.3521,-1.3566,0.0386,5.0,1.0,,,,,,,,,,0.1159
+cic2017,none - global,ENS,0.4592,0.4656,-0.6448,0.5172,-1.5055,0.166,-1.5481,0.0258,5.0,0.0,,,,,,,,,,0.1031
+cic2017,known-family detection,ENS,,,,,,,,,,,0.9998,0.9998,0.9998,,,,,,,
+cic2017,unseen test rows on conflicting vectors (per seed),-,,,,,,,,,,,,,,0.0,0.0,0.0,3.8,29.0,0.0,
+cic2017i,trainonly - global,RF,0.7894,0.7366,5.2793,9.2,-5.0076,17.6222,0.7125,0.1863,5.0,4.0,,,,,,,,,,0.7453
+cic2017i,none - global,RF,0.7894,0.7366,5.2793,9.2,-4.8015,18.0164,0.7125,0.1863,5.0,4.0,,,,,,,,,,0.7453
+cic2017i,known-family detection,RF,,,,,,,,,,,0.9978,0.9976,0.9976,,,,,,,
+cic2017i,trainonly - global,ENS,0.841,0.7771,6.3865,12.3234,-2.9059,18.0175,0.6435,0.2236,5.0,4.0,,,,,,,,,,0.7453
+cic2017i,none - global,ENS,0.841,0.7771,6.3865,12.3234,-3.1169,18.0494,0.6435,0.2236,5.0,4.0,,,,,,,,,,0.7453
+cic2017i,known-family detection,ENS,,,,,,,,,,,0.9983,0.9989,0.9989,,,,,,,
+cic2017i,unseen test rows on conflicting vectors (per seed),-,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,241.8,0.0,
+cic2018,trainonly - global,RF,0.5587,0.5317,2.6967,10.2179,-2.357,11.3726,0.3277,0.5043,5.0,1.0,,,,,,,,,,0.8279
+cic2018,none - global,RF,0.5588,0.5317,2.7023,8.2381,-6.4257,9.7199,0.4073,0.414,5.0,4.0,,,,,,,,,,0.8279
+cic2018,known-family detection,RF,,,,,,,,,,,0.9988,0.9989,0.9991,,,,,,,
+cic2018,trainonly - global,ENS,0.6559,0.5872,6.8702,10.9978,-1.0874,21.3405,0.7756,0.1579,5.0,5.0,,,,,,,,,,0.6315
+cic2018,none - global,ENS,0.6517,0.5872,6.4473,11.8228,-1.5282,20.6262,0.6771,0.2046,5.0,4.0,,,,,,,,,,0.6315
+cic2018,known-family detection,ENS,,,,,,,,,,,0.9994,0.9994,0.9994,,,,,,,
+cic2018,unseen test rows on conflicting vectors (per seed),-,,,,,,,,,,,,,,0.0,2.4,0.0,1.4,,4.4,

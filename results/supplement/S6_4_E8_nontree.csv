@@ -1,0 +1,31 @@
+Release,Model,Features,Unseen @1%,Known @1%,Test FPR,Comparison,Delta (pts),p (Holm),95% bootstrap CI
+2017 orig.,LR,all features,0.118,0.777,0.0102,,,,
+2017 orig.,LR,no shortcut fields,0.085,0.677,0.0098,P1: all minus no-shortcut,+3.3,<0.001,"[+1.8, +4.9]"
+2017 orig.,LR,GA (seed 0),0.116,0.329,0.0103,selected minus all,-0.2,0.040,"[-1.4, +0.8]"
+2017 orig.,LR,MI,0.048,0.220,0.0089,selected minus all,-7.1,<0.001,"[-16.4, +1.4]"
+2017 orig.,LR,RF importance,0.115,0.327,0.0087,selected minus all,-0.3,0.082,"[-1.2, +0.7]"
+2017 orig.,MLP,all features,0.324,0.996,0.0102,,,,
+2017 orig.,MLP,no shortcut fields,0.192,0.938,0.0105,P1: all minus no-shortcut,+13.2,0.070,"[+6.6, +23.3]"
+2017 orig.,MLP,GA (seed 0),0.226,0.987,0.0104,selected minus all,-9.9,0.200,"[-24.0, +1.2]"
+2017 orig.,MLP,MI,0.174,0.887,0.0101,selected minus all,-15.1,0.128,"[-28.8, -2.5]"
+2017 orig.,MLP,RF importance,0.221,0.839,0.0069,selected minus all,-10.4,0.200,"[-23.6, -0.1]"
+2017 corr.,LR,all features,0.174,0.780,0.0099,,,,
+2017 corr.,LR,no shortcut fields,0.165,0.747,0.0096,P1: all minus no-shortcut,+0.9,0.093,"[-0.2, +2.1]"
+2017 corr.,LR,GA (seed 0),0.100,0.223,0.0099,selected minus all,-7.4,<0.001,"[-24.7, +8.7]"
+2017 corr.,LR,MI,0.012,0.224,0.0100,selected minus all,-16.2,<0.001,"[-30.1, -4.0]"
+2017 corr.,LR,RF importance,0.002,0.458,0.0101,selected minus all,-17.1,<0.001,"[-30.3, -5.2]"
+2017 corr.,MLP,all features,0.352,1.000,0.0100,,,,
+2017 corr.,MLP,no shortcut fields,0.204,0.999,0.0099,P1: all minus no-shortcut,+14.8,0.013,"[+5.1, +26.0]"
+2017 corr.,MLP,GA (seed 0),0.604,0.997,0.0101,selected minus all,+25.1,0.008,"[+11.2, +40.6]"
+2017 corr.,MLP,MI,0.172,0.984,0.0104,selected minus all,-18.0,0.006,"[-30.0, -7.6]"
+2017 corr.,MLP,RF importance,0.181,0.991,0.0098,selected minus all,-17.1,0.006,"[-29.8, -7.1]"
+2018,LR,all features,0.317,0.871,0.0100,,,,
+2018,LR,no shortcut fields,0.174,0.765,0.0103,P1: all minus no-shortcut,+14.3,<0.001,"[+5.0, +25.3]"
+2018,LR,GA (seed 0),0.008,0.479,0.0102,selected minus all,-30.9,<0.001,"[-42.8, -19.5]"
+2018,LR,MI,0.002,0.223,0.0100,selected minus all,-31.5,<0.001,"[-44.0, -19.4]"
+2018,LR,RF importance,0.094,0.355,0.0099,selected minus all,-22.3,<0.001,"[-34.0, -11.9]"
+2018,MLP,all features,0.274,0.996,0.0102,,,,
+2018,MLP,no shortcut fields,0.112,0.946,0.0100,P1: all minus no-shortcut,+16.3,0.013,"[+9.5, +24.4]"
+2018,MLP,GA (seed 0),0.226,0.992,0.0101,selected minus all,-4.8,0.311,"[-14.6, +8.5]"
+2018,MLP,MI,0.054,0.863,0.0071,selected minus all,-22.1,0.003,"[-31.4, -13.9]"
+2018,MLP,RF importance,0.138,0.993,0.0099,selected minus all,-13.6,0.067,"[-26.2, -0.4]"

@@ -1,11 +1,12 @@
-# How Much Do Evaluation Choices Inflate Zero-Day Intrusion Detection?
+# Evaluation Choices and Hidden Measurement Errors in Zero-Day Network Intrusion Detection
 
-Code, per-seed results and figures for the paper of the same title (Shayan Kheirabadi et al., under review).
+Code, per-seed results and figures for the paper of the same title (Shayan Kheirabadi et al., under review). An earlier version of the study was titled "How Much Do Evaluation Choices Inflate Zero-Day Intrusion Detection?".
 
 The study measures how seven common evaluation choices change the detection of **unseen attack families** under a
 leave-one-attack-family-out (LOAO) protocol with thresholds set on benign validation flows at a fixed 1% (and 0.1%)
-false-positive rate, over five seeds, on the original and corrected CIC-IDS2017 releases and on CSE-CIC-IDS2018,
-plus an audit of Edge-IIoTset.
+false-positive rate, over ten seeds, on the original and corrected CIC-IDS2017 releases and on CSE-CIC-IDS2018,
+plus an audit of Edge-IIoTset. Revision checks (`revision/`) add label-conflict handling, duplicate redundancy,
+fixed feature budgets, threshold ties, non-tree controls, shortcut reliance, cascade budget shares and GA stability.
 
 ## Repository layout
 
@@ -13,8 +14,9 @@ plus an audit of Edge-IIoTset.
 |---|---|
 | `preprocessing/` | Cleaning of each release: identifier removal, NaN/Inf rows, label-conflicting vectors, duplicates |
 | `experiments/` | Shared splits (`loao_common.py`), per-fold feature selection, the LOAO runs and the pitfall ablation |
-| `analysis/` | Statistics (paper Tables 3-5), figures (Figures 1-4), supplementary tables (S1-S5) |
-| `results/` | Per-seed result files (`results_<release>.csv`, `pitfalls_<release>.csv`), selected features (`fs_<release>.json`), tables |
+| `revision/` | Revision checks E1-E10 (`rev_*.py`), the queue that runs them (`rev_queue.sh`) and their statistics (`rev_stats.py`) |
+| `analysis/` | Statistics (paper Tables 4, 6, 7), figures (Figures 1-5), supplementary tables (S1-S6) |
+| `results/` | Per-seed result files (`results_<release>.csv`, `pitfalls_<release>.csv`, seeds 0-9), revision checks (`revision/rev_<check>_<release>.csv`), selected features, tables and supplement CSVs |
 | `figures/` | Paper figures (PDF and PNG) |
 
 Release keys: `cic2017` = CIC-IDS2017 original, `cic2017i` = CIC-IDS2017 corrected (Liu et al., CNS 2022),
@@ -64,28 +66,58 @@ python preprocessing/balance_v2.py && python experiments/ga_v4.py   # thesis GA 
 for ds in cic2017 cic2017i cic2018; do python experiments/fs_per_fold.py $ds; done
 
 # 4. LOAO runs and pitfall ablation (long)
-for ds in cic2017 cic2017i cic2018; do python experiments/loao.py $ds; done
-for ds in cic2017 cic2018; do python experiments/pitfalls.py $ds; done
+for ds in cic2017 cic2017i cic2018; do python experiments/loao.py $ds --seeds 0 1 2 3 4 5 6 7 8 9; done
+for ds in cic2017 cic2017i cic2018; do python experiments/pitfalls.py $ds --seeds 0 1 2 3 4 5 6 7 8 9; done
 # P4 (label-noisy family): run loao.py cic2018 with Infiltration in MAIN instead of RARE
 # (loao_common.py) and keep the output in ~/thesis/loao/old_2018_with_infiltration/
 
 # 5. Tables, figures, supplement
-python analysis/stats.py                          # paper Tables 3-5 -> ~/thesis/loao/tables
+python analysis/stats.py                          # paper Tables 4, 6, 7 -> ~/thesis/loao/tables
 python analysis/make_figs.py results figures      # Figures 1-4
-python analysis/make_supplement.py results results/tables   # supplement S1, S3a, S5
+python analysis/make_supplement.py results results/supplement   # supplement S1, S3a, S5
 python analysis/export_fs.py                      # supplement S3b (feature lists), S4 (versions)
 ```
+
+## Revision checks (E1-E10, threshold ties)
+
+The revision scripts import `loao_common.py`, so copy `experiments/*.py` and `revision/*` into one folder
+(`~/thesis/loao_code`) and run the queue from there. Every step is resumable and writes `~/thesis/loao/rev_<check>_<release>.csv`.
+
+```bash
+cp experiments/*.py revision/* ~/thesis/loao_code/ && cd ~/thesis/loao_code
+nohup bash rev_queue.sh > ~/thesis/rev_logs/queue.log 2>&1 &   # all checks, in priority order
+bash rev_status.sh                                              # progress, running step, tracebacks
+# threshold ties and fixed-k sweep on seeds 5-9
+for d in cic2017 cic2017i cic2018; do python rev_fs.py $d --seeds 5 6 7 8 9; python rev_run.py --exp ksweep $d --seeds 5 6 7 8 9; done
+python rev_stats.py                                             # summary tables -> ~/thesis/loao/tables
+python analysis/make_s6.py results/revision results/revision results results/tables results/supplement   # supplement S6
+python analysis/make_fig5.py results/revision                   # Figure 5
+```
+
+| Check | Script call | Paper item |
+|---|---|---|
+| E1 fixed feature budgets, threshold ties | `rev_fs.py`, `rev_run.py --exp ksweep` | Fig. 5, Section 4.4, Table 5 (tie row), S6.6-S6.7 |
+| E2 label-conflict handling | `rev_build_data.py`, `rev_run.py --exp conflict` | Table 5, Section 4.4, S6.2 |
+| E4 GA rerun per seed | `rev_fs.py --ga` | Section 4.3, S6.8-S6.9 |
+| E5 duplicates in capped pools | `rev_dupstats.py` | Section 4.1, S6.1 |
+| E6 cascade budget shares | `rev_run.py --exp cascade` | Section 4.2, Table 5, S6.5 |
+| E8 non-tree controls (LR, MLP) | `rev_run.py --exp nontree` | Table 5, Section 4.3, S6.4 |
+| E9 shortcut reliance at test time | `rev_run.py --exp shortcut` | Table 5, Section 4.1, S6.3 |
+| E10 GA fitness weight | `rev_fs.py --alpha`, `rev_run.py --exp gaweight` | Section 4.3, S6.9 |
 
 ## Where each paper result comes from
 
 | Paper item | Script | File |
 |---|---|---|
 | Table 2 (cleaning) | `preprocessing/*` | `results/report_<release>.json` |
-| Table 3 (pitfalls P1-P7) | `analysis/stats.py` | `results/tables/table1_pitfalls.*` |
-| Table 4 (feature selection) | `analysis/stats.py` | `results/tables/table2_feature_selection.*` |
-| Table 5 (cascade) | `analysis/stats.py` | `results/tables/table3_cascade.*` |
+| Table 4 (pitfalls P1-P7) | `analysis/stats.py` | `results/tables/table1_pitfalls.*` |
+| Table 5 (robustness checks) | `revision/rev_stats.py`, `analysis/make_s6.py` | `results/tables/rev_*`, `results/supplement/S6_*` |
+| Table 6 (cascade) | `analysis/stats.py` | `results/tables/table3_cascade.*` |
+| Table 7 (feature selection) | `analysis/stats.py` | `results/tables/table2_feature_selection.*` |
 | Figures 1-4 | `analysis/make_figs.py` | `figures/` |
-| Supplement S1, S3a, S5 | `analysis/make_supplement.py` | `results/tables/S*.md` |
+| Figure 5 | `analysis/make_fig5.py` | `figures/fig5_ksweep.*` |
+| Supplement S1, S3a, S5 | `analysis/make_supplement.py` | `results/supplement/S1_*`, `S3_k`, `S5_*` |
+| Supplement S6 | `analysis/make_s6.py` | `results/supplement/S6_*` |
 | Supplement S3b, S4 | `analysis/export_fs.py` | `results/tables/S3_features.md`, `results/S4_versions.txt` |
 
 ## Result file format
