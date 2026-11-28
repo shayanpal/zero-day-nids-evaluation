@@ -1,0 +1,88 @@
+{
+ "rows": 11310799,
+ "n_features": 70,
+ "conflict_rows_multilabel": 0,
+ "conflict_rows_binary": 0,
+ "duplicate_rows_after_conflicts": 0,
+ "duplicate_share": 0.0,
+ "binary_conflict_share": 0.0,
+ "identifier_fields": [
+  "Dst Port",
+  "Protocol",
+  "Init Fwd Win Byts",
+  "Init Bwd Win Byts"
+ ],
+ "identifier_flags": [
+  [
+   "Dst Port",
+   0.913
+  ]
+ ],
+ "family_identifier_flags": [
+  [
+   "Botnet",
+   "Dst Port",
+   0.998
+  ],
+  [
+   "Botnet",
+   "Init Bwd Win Byts",
+   0.994
+  ],
+  [
+   "BruteForce",
+   "Dst Port",
+   0.999
+  ],
+  [
+   "BruteForce",
+   "Init Fwd Win Byts",
+   1.0
+  ],
+  [
+   "BruteForce",
+   "Init Bwd Win Byts",
+   1.0
+  ],
+  [
+   "DoS",
+   "Init Fwd Win Byts",
+   0.999
+  ]
+ ],
+ "family_identifier_auc": {
+  "Botnet|Dst Port": 0.9977,
+  "Botnet|Protocol": 0.5989,
+  "Botnet|Init Fwd Win Byts": 0.7677,
+  "Botnet|Init Bwd Win Byts": 0.9937,
+  "BruteForce|Dst Port": 0.9994,
+  "BruteForce|Protocol": 0.5993,
+  "BruteForce|Init Fwd Win Byts": 0.9998,
+  "BruteForce|Init Bwd Win Byts": 0.9999,
+  "DDoS|Dst Port": 0.9387,
+  "DDoS|Protocol": 0.5992,
+  "DDoS|Init Fwd Win Byts": 0.8655,
+  "DDoS|Init Bwd Win Byts": 0.9045,
+  "DoS|Dst Port": 0.9395,
+  "DoS|Protocol": 0.6005,
+  "DoS|Init Fwd Win Byts": 0.9987,
+  "DoS|Init Bwd Win Byts": 0.8616,
+  "Infiltration|Dst Port": 0.6019,
+  "Infiltration|Protocol": 0.5247,
+  "Infiltration|Init Fwd Win Byts": 0.6646,
+  "Infiltration|Init Bwd Win Byts": 0.6488,
+  "WebAttack|Dst Port": 0.9483,
+  "WebAttack|Protocol": 0.5122,
+  "WebAttack|Init Fwd Win Byts": 0.7762,
+  "WebAttack|Init Bwd Win Byts": 0.7886
+ },
+ "behavioural_strong": [],
+ "benign_like_share": {
+  "Botnet": 0.0025,
+  "BruteForce": 0.0,
+  "DDoS": 0.0008,
+  "DoS": 0.0007,
+  "Infiltration": 0.5381,
+  "WebAttack": 0.0981
+ }
+}

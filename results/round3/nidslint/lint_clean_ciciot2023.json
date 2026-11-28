@@ -1,0 +1,47 @@
+{
+ "rows": 2181192,
+ "n_features": 39,
+ "conflict_rows_multilabel": 0,
+ "conflict_rows_binary": 0,
+ "duplicate_rows_after_conflicts": 0,
+ "duplicate_share": 0.0,
+ "binary_conflict_share": 0.0,
+ "identifier_fields": [
+  "Protocol Type",
+  "Time_To_Live"
+ ],
+ "identifier_flags": [],
+ "family_identifier_flags": [
+  [
+   "Mirai",
+   "Protocol Type",
+   0.984
+  ]
+ ],
+ "family_identifier_auc": {
+  "BruteForce|Protocol Type": 0.5429,
+  "BruteForce|Time_To_Live": 0.6131,
+  "DDoS|Protocol Type": 0.6653,
+  "DDoS|Time_To_Live": 0.9442,
+  "DoS|Protocol Type": 0.674,
+  "DoS|Time_To_Live": 0.9287,
+  "Mirai|Protocol Type": 0.9844,
+  "Mirai|Time_To_Live": 0.9213,
+  "Recon|Protocol Type": 0.5404,
+  "Recon|Time_To_Live": 0.635,
+  "Spoofing|Protocol Type": 0.6173,
+  "Spoofing|Time_To_Live": 0.6457,
+  "Web|Protocol Type": 0.5806,
+  "Web|Time_To_Live": 0.6218
+ },
+ "behavioural_strong": [],
+ "benign_like_share": {
+  "BruteForce": 0.441,
+  "DDoS": 0.0,
+  "DoS": 0.0001,
+  "Mirai": 0.0,
+  "Recon": 0.5145,
+  "Spoofing": 0.2053,
+  "Web": 0.5252
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "rows": 1832231,
+ "n_features": 83,
+ "conflict_rows_multilabel": 0,
+ "conflict_rows_binary": 0,
+ "duplicate_rows_after_conflicts": 0,
+ "duplicate_share": 0.0,
+ "binary_conflict_share": 0.0,
+ "identifier_fields": [
+  "Dst Port",
+  "Protocol",
+  "FWD Init Win Bytes",
+  "Bwd Init Win Bytes"
+ ],
+ "identifier_flags": [
+  [
+   "Dst Port",
+   0.944
+  ]
+ ],
+ "family_identifier_flags": [
+  [
+   "Botnet",
+   "Dst Port",
+   0.999
+  ],
+  [
+   "Botnet",
+   "Bwd Init Win Bytes",
+   0.991
+  ],
+  [
+   "BruteForce",
+   "Dst Port",
+   0.998
+  ],
+  [
+   "DDoS",
+   "Bwd Init Win Bytes",
+   0.999
+  ],
+  [
+   "DoS",
+   "Bwd Init Win Bytes",
+   0.994
+  ],
+  [
+   "InfilPortscan",
+   "Dst Port",
+   0.983
+  ],
+  [
+   "InfilPortscan",
+   "FWD Init Win Bytes",
+   0.993
+  ],
+  [
+   "PortScan",
+   "Dst Port",
+   0.97
+  ],
+  [
+   "WebAttack",
+   "Bwd Init Win Bytes",
+   0.994
+  ]
+ ],
+ "family_identifier_auc": {
+  "Botnet|Dst Port": 0.9993,
+  "Botnet|Protocol": 0.8096,
+  "Botnet|FWD Init Win Bytes": 0.9202,
+  "Botnet|Bwd Init Win Bytes": 0.9907,
+  "BruteForce|Dst Port": 0.9977,
+  "BruteForce|Protocol": 0.795,
+  "BruteForce|FWD Init Win Bytes": 0.9274,
+  "BruteForce|Bwd Init Win Bytes": 0.8139,
+  "DDoS|Dst Port": 0.9398,
+  "DDoS|Protocol": 0.7959,
+  "DDoS|FWD Init Win Bytes": 0.9083,
+  "DDoS|Bwd Init Win Bytes": 0.9991,
+  "DoS|Dst Port": 0.939,
+  "DoS|Protocol": 0.7948,
+  "DoS|FWD Init Win Bytes": 0.9256,
+  "DoS|Bwd Init Win Bytes": 0.994,
+  "InfilPortscan|Dst Port": 0.9827,
+  "InfilPortscan|Protocol": 0.7911,
+  "InfilPortscan|FWD Init Win Bytes": 0.9931,
+  "InfilPortscan|Bwd Init Win Bytes": 0.6841,
+  "PortScan|Dst Port": 0.9699,
+  "PortScan|Protocol": 0.7953,
+  "PortScan|FWD Init Win Bytes": 0.9494,
+  "PortScan|Bwd Init Win Bytes": 0.6913,
+  "WebAttack|Dst Port": 0.9225,
+  "WebAttack|Protocol": 0.777,
+  "WebAttack|FWD Init Win Bytes": 0.9155,
+  "WebAttack|Bwd Init Win Bytes": 0.9939
+ },
+ "behavioural_strong": [
+  [
+   "Total Length of Bwd Packet",
+   0.979
+  ],
+  [
+   "Bwd Packet Length Mean",
+   0.977
+  ],
+  [
+   "Bwd Segment Size Avg",
+   0.977
+  ],
+  [
+   "Bwd Packet Length Max",
+   0.969
+  ],
+  [
+   "Packet Length Max",
+   0.966
+  ],
+  [
+   "Packet Length Std",
+   0.965
+  ],
+  [
+   "Packet Length Variance",
+   0.965
+  ],
+  [
+   "Packet Length Mean",
+   0.959
+  ],
+  [
+   "Average Packet Size",
+   0.959
+  ],
+  [
+   "Subflow Bwd Bytes",
+   0.959
+  ],
+  [
+   "Fwd Packet Length Max",
+   0.956
+  ],
+  [
+   "Total Length of Fwd Packet",
+   0.946
+  ],
+  [
+   "RST Flag Count",
+   0.935
+  ],
+  [
+   "ACK Flag Count",
+   0.93
+  ],
+  [
+   "Total TCP Flow Time",
+   0.93
+  ],
+  [
+   "Bwd Header Length",
+   0.906
+  ]
+ ],
+ "benign_like_share": {
+  "Botnet": 0.0,
+  "BruteForce": 0.0009,
+  "DDoS": 0.0,
+  "DoS": 0.0013,
+  "InfilPortscan": 0.0042,
+  "PortScan": 0.0005,
+  "WebAttack": 0.1636
+ }
+}

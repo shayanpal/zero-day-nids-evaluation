@@ -1,0 +1,187 @@
+{
+ "rows": 1789954,
+ "n_features": 79,
+ "conflict_rows_multilabel": 0,
+ "conflict_rows_binary": 0,
+ "duplicate_rows_after_conflicts": 319639,
+ "duplicate_share": 0.1785738627920047,
+ "binary_conflict_share": 0.0,
+ "identifier_fields": [
+  "timestamp"
+ ],
+ "identifier_flags": [
+  [
+   "timestamp",
+   0.949
+  ]
+ ],
+ "family_identifier_flags": [
+  [
+   "bot",
+   "timestamp",
+   0.989
+  ],
+  [
+   "ddos",
+   "timestamp",
+   0.995
+  ],
+  [
+   "dos_goldeneye",
+   "timestamp",
+   0.998
+  ],
+  [
+   "dos_hulk",
+   "timestamp",
+   0.995
+  ],
+  [
+   "dos_slowhttptest",
+   "timestamp",
+   0.994
+  ],
+  [
+   "dos_slowloris",
+   "timestamp",
+   0.993
+  ],
+  [
+   "ftp_patator",
+   "timestamp",
+   0.956
+  ],
+  [
+   "portscan",
+   "timestamp",
+   0.997
+  ],
+  [
+   "ssh_patator",
+   "timestamp",
+   0.967
+  ],
+  [
+   "webattack_bruteforce",
+   "timestamp",
+   0.987
+  ],
+  [
+   "webattack_xss",
+   "timestamp",
+   0.998
+  ]
+ ],
+ "family_identifier_auc": {
+  "bot|timestamp": 0.9889,
+  "ddos|timestamp": 0.9948,
+  "dos_goldeneye|timestamp": 0.9975,
+  "dos_hulk|timestamp": 0.9951,
+  "dos_slowhttptest|timestamp": 0.9938,
+  "dos_slowloris|timestamp": 0.9926,
+  "ftp_patator|timestamp": 0.9563,
+  "portscan|timestamp": 0.9971,
+  "ssh_patator|timestamp": 0.9667,
+  "webattack_bruteforce|timestamp": 0.9866,
+  "webattack_xss|timestamp": 0.9976
+ },
+ "behavioural_strong": [
+  [
+   "bwd_pkt_len_mean",
+   0.977
+  ],
+  [
+   "bwd_pkt_len_tot",
+   0.974
+  ],
+  [
+   "pkt_len_mean",
+   0.971
+  ],
+  [
+   "bwd_pkt_len_max",
+   0.966
+  ],
+  [
+   "bwd_subflow_bytes_mean",
+   0.966
+  ],
+  [
+   "pkt_len_max",
+   0.965
+  ],
+  [
+   "fwd_pkt_len_max",
+   0.957
+  ],
+  [
+   "pkt_len_var",
+   0.956
+  ],
+  [
+   "pkt_len_std",
+   0.956
+  ],
+  [
+   "dst_port",
+   0.955
+  ],
+  [
+   "fwd_subflow_bytes_mean",
+   0.955
+  ],
+  [
+   "fwd_pkt_len_mean",
+   0.952
+  ],
+  [
+   "fwd_pkt_len_tot",
+   0.951
+  ],
+  [
+   "flag_ack",
+   0.95
+  ],
+  [
+   "fwd_pkt_hdr_len_tot",
+   0.928
+  ],
+  [
+   "bwd_pkt_hdr_len_tot",
+   0.925
+  ],
+  [
+   "bwd_tcp_init_win_bytes",
+   0.922
+  ],
+  [
+   "fwd_pkt_hdr_len_min",
+   0.914
+  ],
+  [
+   "fwd_iat_max",
+   0.911
+  ],
+  [
+   "fwd_iat_tot",
+   0.907
+  ],
+  [
+   "fwd_tcp_init_win_bytes",
+   0.901
+  ]
+ ],
+ "benign_like_share": {
+  "bot": 0.0,
+  "ddos": 0.0,
+  "dos_goldeneye": 0.0018,
+  "dos_hulk": 0.0009,
+  "dos_slowhttptest": 0.0012,
+  "dos_slowloris": 0.0014,
+  "ftp_patator": 0.0,
+  "portscan": 0.0005,
+  "ssh_patator": 0.0,
+  "webattack_bruteforce": 0.0073,
+  "webattack_xss": 0.0
+ }
+}

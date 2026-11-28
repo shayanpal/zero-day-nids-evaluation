@@ -1,0 +1,63 @@
+{
+ "rows": 151239,
+ "n_features": 70,
+ "conflict_rows_multilabel": 0,
+ "conflict_rows_binary": 0,
+ "duplicate_rows_after_conflicts": 0,
+ "duplicate_share": 0.0,
+ "binary_conflict_share": 0.0,
+ "identifier_fields": [
+  "sttl",
+  "dttl",
+  "ct_state_ttl"
+ ],
+ "identifier_flags": [],
+ "family_identifier_flags": [
+  [
+   "Analysis",
+   "sttl",
+   0.961
+  ]
+ ],
+ "family_identifier_auc": {
+  "Analysis|sttl": 0.9611,
+  "Analysis|dttl": 0.8664,
+  "Analysis|ct_state_ttl": 0.8802,
+  "Backdoor|sttl": 0.842,
+  "Backdoor|dttl": 0.8772,
+  "Backdoor|ct_state_ttl": 0.8441,
+  "DoS|sttl": 0.8786,
+  "DoS|dttl": 0.8593,
+  "DoS|ct_state_ttl": 0.8537,
+  "Exploits|sttl": 0.9022,
+  "Exploits|dttl": 0.8637,
+  "Exploits|ct_state_ttl": 0.8759,
+  "Fuzzers|sttl": 0.8667,
+  "Fuzzers|dttl": 0.8287,
+  "Fuzzers|ct_state_ttl": 0.8587,
+  "Generic|sttl": 0.8551,
+  "Generic|dttl": 0.9337,
+  "Generic|ct_state_ttl": 0.9475,
+  "Reconnaissance|sttl": 0.8675,
+  "Reconnaissance|dttl": 0.8355,
+  "Reconnaissance|ct_state_ttl": 0.8564,
+  "Shellcode|sttl": 0.8717,
+  "Shellcode|dttl": 0.8719,
+  "Shellcode|ct_state_ttl": 0.8964,
+  "Worms|sttl": 0.858,
+  "Worms|dttl": 0.8473,
+  "Worms|ct_state_ttl": 0.8618
+ },
+ "behavioural_strong": [],
+ "benign_like_share": {
+  "Analysis": 0.0393,
+  "Backdoor": 0.2637,
+  "DoS": 0.0903,
+  "Exploits": 0.0469,
+  "Fuzzers": 0.7832,
+  "Generic": 0.0225,
+  "Reconnaissance": 0.0033,
+  "Shellcode": 0.0341,
+  "Worms": 0.1519
+ }
+}

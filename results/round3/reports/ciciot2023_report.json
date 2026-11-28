@@ -1,0 +1,53 @@
+{
+  "raw_rows_per_family": {
+    "DDoS": 32536197,
+    "DoS": 7746554,
+    "Mirai": 2521731,
+    "Benign": 1051373,
+    "Recon": 661121,
+    "Spoofing": 465937,
+    "Web": 23799,
+    "BruteForce": 12522,
+    "_missing_label": 9
+  },
+  "sampled_rows_per_family": {
+    "Benign": 1051373,
+    "DDoS": 252000,
+    "DoS": 252000,
+    "Mirai": 251664,
+    "Recon": 248103,
+    "Spoofing": 246956,
+    "Web": 23799,
+    "BruteForce": 12522
+  },
+  "cap_per_family_per_file": 4000,
+  "duplicate_share_per_family": {
+    "Benign": 0.0039,
+    "BruteForce": 0.0002,
+    "DDoS": 0.2029,
+    "DoS": 0.2269,
+    "Mirai": 0.0114,
+    "Recon": 0.006,
+    "Spoofing": 0.0606,
+    "Web": 0.0038
+  },
+  "conflict_rows_removed_per_family": {
+    "Spoofing": 711,
+    "Benign": 688,
+    "Recon": 309,
+    "Web": 87,
+    "BruteForce": 15
+  },
+  "attack_attack_shared_removed": 23586,
+  "clean_rows_per_family": {
+    "Benign": 1046608,
+    "Mirai": 248791,
+    "Recon": 245884,
+    "Spoofing": 231142,
+    "DDoS": 186844,
+    "DoS": 185815,
+    "Web": 23605,
+    "BruteForce": 12503
+  },
+  "n_features": 39
+}
