@@ -8033,7 +8033,29 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Fwd Packets",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Std",
+    "Bwd PSH Flags",
+    "Fwd Header Length",
+    "Bwd Packets/s",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "Fwd Avg Packets/Bulk",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Init_Win_bytes_forward"
+   ],
+   "k": 16,
+   "ga_val_macroF1": 0.8865,
+   "ga_generations": 42,
+   "ga_source": "seed5"
   },
   "DDoS": {
    "mi_rank": [
@@ -8272,7 +8294,25 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Length of Fwd Packets",
+    "Flow IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "RST Flag Count",
+    "Down/Up Ratio",
+    "Avg Bwd Segment Size",
+    "Init_Win_bytes_forward"
+   ],
+   "k": 12,
+   "ga_val_macroF1": 0.9106,
+   "ga_generations": 57,
+   "ga_source": "seed5"
   },
   "PortScan": {
    "mi_rank": [
@@ -8511,7 +8551,24 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Min",
+    "SYN Flag Count",
+    "Avg Bwd Segment Size",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+   ],
+   "k": 11,
+   "ga_val_macroF1": 0.9113,
+   "ga_generations": 58,
+   "ga_source": "seed5"
   },
   "BruteForce": {
    "mi_rank": [
@@ -8750,7 +8807,30 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Min",
+    "Bwd Packets/s",
+    "Packet Length Std",
+    "SYN Flag Count",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Active Mean"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.9034,
+   "ga_generations": 51,
+   "ga_source": "seed5"
   },
   "Botnet": {
    "mi_rank": [
@@ -8989,7 +9069,28 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Packet Length Std",
+    "FIN Flag Count",
+    "PSH Flag Count",
+    "Average Packet Size",
+    "Fwd Avg Packets/Bulk",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes"
+   ],
+   "k": 15,
+   "ga_val_macroF1": 0.919,
+   "ga_generations": 33,
+   "ga_source": "seed5"
   },
   "WebAttack": {
    "mi_rank": [
@@ -9228,7 +9329,21 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Bwd Packet Length Max",
+    "Fwd IAT Total",
+    "Packet Length Std",
+    "Subflow Fwd Packets",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "Active Min"
+   ],
+   "k": 8,
+   "ga_val_macroF1": 0.9948,
+   "ga_generations": 60,
+   "ga_source": "seed5"
   }
  },
  "6": {
@@ -9469,7 +9584,33 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd PSH Flags",
+    "FIN Flag Count",
+    "PSH Flag Count",
+    "CWE Flag Count",
+    "Average Packet Size",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "min_seg_size_forward",
+    "Active Min"
+   ],
+   "k": 20,
+   "ga_val_macroF1": 0.8944,
+   "ga_generations": 29,
+   "ga_source": "seed6"
   },
   "DDoS": {
    "mi_rank": [
@@ -9708,7 +9849,30 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Fwd Packet Length Max",
+    "Bwd Packet Length Mean",
+    "Fwd IAT Min",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd Header Length",
+    "Bwd Packets/s",
+    "SYN Flag Count",
+    "PSH Flag Count",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "min_seg_size_forward",
+    "Active Max"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.9167,
+   "ga_generations": 38,
+   "ga_source": "seed6"
   },
   "PortScan": {
    "mi_rank": [
@@ -9947,7 +10111,29 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Fwd Packet Length Std",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Fwd PSH Flags",
+    "Bwd URG Flags",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Subflow Fwd Bytes",
+    "Init_Win_bytes_forward",
+    "min_seg_size_forward",
+    "Active Std"
+   ],
+   "k": 16,
+   "ga_val_macroF1": 0.9135,
+   "ga_generations": 34,
+   "ga_source": "seed6"
   },
   "BruteForce": {
    "mi_rank": [
@@ -10186,7 +10372,38 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Fwd PSH Flags",
+    "Bwd URG Flags",
+    "Min Packet Length",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "PSH Flag Count",
+    "Average Packet Size",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Min"
+   ],
+   "k": 25,
+   "ga_val_macroF1": 0.9109,
+   "ga_generations": 21,
+   "ga_source": "seed6"
   },
   "Botnet": {
    "mi_rank": [
@@ -10425,7 +10642,24 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Flow Duration",
+    "Bwd Packet Length Max",
+    "Fwd IAT Min",
+    "Bwd PSH Flags",
+    "Fwd Packets/s",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "Subflow Fwd Bytes",
+    "Init_Win_bytes_forward",
+    "min_seg_size_forward"
+   ],
+   "k": 11,
+   "ga_val_macroF1": 0.9212,
+   "ga_generations": 57,
+   "ga_source": "seed6"
   },
   "WebAttack": {
    "mi_rank": [
@@ -10664,7 +10898,20 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Bwd Packet Length Mean",
+    "Fwd IAT Mean",
+    "Fwd IAT Max",
+    "Average Packet Size",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+   ],
+   "k": 7,
+   "ga_val_macroF1": 0.9974,
+   "ga_generations": 60,
+   "ga_source": "seed6"
   }
  },
  "7": {
@@ -10905,7 +11152,30 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Total Length of Fwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Std",
+    "Bwd PSH Flags",
+    "Bwd Header Length",
+    "Max Packet Length",
+    "Packet Length Variance",
+    "URG Flag Count",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Active Mean"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.899,
+   "ga_generations": 60,
+   "ga_source": "seed7"
   },
   "DDoS": {
    "mi_rank": [
@@ -11144,7 +11414,29 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Fwd Packets",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Min",
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Active Max"
+   ],
+   "k": 16,
+   "ga_val_macroF1": 0.9214,
+   "ga_generations": 49,
+   "ga_source": "seed7"
   },
   "PortScan": {
    "mi_rank": [
@@ -11383,7 +11675,30 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Backward Packets",
+    "Fwd Packet Length Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Max",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Max Packet Length",
+    "PSH Flag Count",
+    "URG Flag Count",
+    "Bwd Avg Packets/Bulk",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.9229,
+   "ga_generations": 32,
+   "ga_source": "seed7"
   },
   "BruteForce": {
    "mi_rank": [
@@ -11622,7 +11937,38 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Std",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Max",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Max Packet Length",
+    "Packet Length Variance",
+    "URG Flag Count",
+    "Fwd Avg Packets/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Subflow Fwd Packets",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Active Mean",
+    "Active Min",
+    "Idle Max"
+   ],
+   "k": 25,
+   "ga_val_macroF1": 0.9079,
+   "ga_generations": 23,
+   "ga_source": "seed7"
   },
   "Botnet": {
    "mi_rank": [
@@ -11861,7 +12207,27 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Fwd Packet Length Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Min",
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Max Packet Length",
+    "SYN Flag Count",
+    "URG Flag Count",
+    "Init_Win_bytes_forward",
+    "Active Min"
+   ],
+   "k": 14,
+   "ga_val_macroF1": 0.9178,
+   "ga_generations": 42,
+   "ga_source": "seed7"
   },
   "WebAttack": {
    "mi_rank": [
@@ -12100,7 +12466,20 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Fwd IAT Total",
+    "Bwd IAT Mean",
+    "Packet Length Variance",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Init_Win_bytes_forward"
+   ],
+   "k": 7,
+   "ga_val_macroF1": 0.996,
+   "ga_generations": 60,
+   "ga_source": "seed7"
   }
  },
  "8": {
@@ -12341,7 +12720,29 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd Packets/s",
+    "Packet Length Mean",
+    "RST Flag Count",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Packets/Bulk",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "Idle Std"
+   ],
+   "k": 16,
+   "ga_val_macroF1": 0.895,
+   "ga_generations": 28,
+   "ga_source": "seed8"
   },
   "DDoS": {
    "mi_rank": [
@@ -12580,7 +12981,24 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Packet Length Std",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+   ],
+   "k": 11,
+   "ga_val_macroF1": 0.908,
+   "ga_generations": 36,
+   "ga_source": "seed8"
   },
   "PortScan": {
    "mi_rank": [
@@ -12819,7 +13237,33 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Max",
+    "Bwd Packets/s",
+    "Packet Length Std",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Subflow Fwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward"
+   ],
+   "k": 20,
+   "ga_val_macroF1": 0.9157,
+   "ga_generations": 28,
+   "ga_source": "seed8"
   },
   "BruteForce": {
    "mi_rank": [
@@ -13058,7 +13502,30 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Std",
+    "Flow Packets/s",
+    "Fwd IAT Total",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Packet Length Mean",
+    "Packet Length Variance",
+    "Average Packet Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Subflow Fwd Bytes",
+    "Init_Win_bytes_forward",
+    "Active Std"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.9035,
+   "ga_generations": 30,
+   "ga_source": "seed8"
   },
   "Botnet": {
    "mi_rank": [
@@ -13297,7 +13764,26 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Fwd Packets",
+    "Flow Packets/s",
+    "Fwd IAT Min",
+    "Bwd Header Length",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Packets/Bulk",
+    "Subflow Fwd Packets",
+    "Init_Win_bytes_forward",
+    "Active Std"
+   ],
+   "k": 13,
+   "ga_val_macroF1": 0.909,
+   "ga_generations": 42,
+   "ga_source": "seed8"
   },
   "WebAttack": {
    "mi_rank": [
@@ -13536,7 +14022,21 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Length of Bwd Packets",
+    "Fwd IAT Mean",
+    "Fwd IAT Min",
+    "CWE Flag Count",
+    "Avg Fwd Segment Size",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward"
+   ],
+   "k": 8,
+   "ga_val_macroF1": 0.9978,
+   "ga_generations": 60,
+   "ga_source": "seed8"
   }
  },
  "9": {
@@ -13777,7 +14277,32 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Fwd Packet Length Std",
+    "Flow IAT Max",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Std",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "FIN Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "Avg Fwd Segment Size",
+    "Fwd Avg Packets/Bulk",
+    "Subflow Bwd Packets",
+    "Init_Win_bytes_forward",
+    "act_data_pkt_fwd",
+    "Active Mean"
+   ],
+   "k": 19,
+   "ga_val_macroF1": 0.8911,
+   "ga_generations": 29,
+   "ga_source": "seed9"
   },
   "DDoS": {
    "mi_rank": [
@@ -14016,7 +14541,32 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Flow IAT Min",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Std",
+    "Fwd Header Length",
+    "Fwd Packets/s",
+    "Packet Length Mean",
+    "SYN Flag Count",
+    "CWE Flag Count",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Active Mean"
+   ],
+   "k": 19,
+   "ga_val_macroF1": 0.9183,
+   "ga_generations": 35,
+   "ga_source": "seed9"
   },
   "PortScan": {
    "mi_rank": [
@@ -14255,7 +14805,23 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Mean",
+    "Flow Packets/s",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "ACK Flag Count",
+    "Average Packet Size",
+    "Init_Win_bytes_forward"
+   ],
+   "k": 10,
+   "ga_val_macroF1": 0.9086,
+   "ga_generations": 60,
+   "ga_source": "seed9"
   },
   "BruteForce": {
    "mi_rank": [
@@ -14494,7 +15060,29 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Backward Packets",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Flow IAT Std",
+    "Fwd IAT Min",
+    "Bwd PSH Flags",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Active Mean",
+    "Idle Mean"
+   ],
+   "k": 16,
+   "ga_val_macroF1": 0.907,
+   "ga_generations": 46,
+   "ga_source": "seed9"
   },
   "Botnet": {
    "mi_rank": [
@@ -14733,7 +15321,40 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "FIN Flag Count",
+    "RST Flag Count",
+    "ACK Flag Count",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Packets/Bulk",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Active Mean",
+    "Active Std",
+    "Idle Mean"
+   ],
+   "k": 27,
+   "ga_val_macroF1": 0.9233,
+   "ga_generations": 27,
+   "ga_source": "seed9"
   },
   "WebAttack": {
    "mi_rank": [
@@ -14972,7 +15593,19 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Destination Port",
+    "Total Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+   ],
+   "k": 6,
+   "ga_val_macroF1": 0.994,
+   "ga_generations": 57,
+   "ga_source": "seed9"
   }
  }
 }

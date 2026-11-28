@@ -6154,7 +6154,40 @@
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Duration",
+    "Tot Fwd Pkts",
+    "TotLen Fwd Pkts",
+    "Fwd Pkt Len Max",
+    "Bwd Pkt Len Min",
+    "Flow Byts/s",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Min",
+    "Bwd IAT Tot",
+    "Bwd IAT Mean",
+    "Bwd IAT Max",
+    "Fwd PSH Flags",
+    "Fwd Pkts/s",
+    "Pkt Len Var",
+    "FIN Flag Cnt",
+    "URG Flag Cnt",
+    "CWE Flag Count",
+    "Pkt Size Avg",
+    "Subflow Fwd Byts",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Active Min",
+    "Idle Std"
+   ],
+   "k": 27,
+   "ga_val_macroF1": 0.9534,
+   "ga_generations": 34,
+   "ga_source": "seed5"
   },
   "DDoS": {
    "mi_rank": [
@@ -6372,7 +6405,38 @@
     0.00317,
     0.00201,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Protocol",
+    "Flow Duration",
+    "Fwd Pkt Len Std",
+    "Bwd Pkt Len Max",
+    "Bwd Pkt Len Mean",
+    "Flow Byts/s",
+    "Flow Pkts/s",
+    "Flow IAT Max",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Fwd PSH Flags",
+    "FIN Flag Cnt",
+    "SYN Flag Cnt",
+    "URG Flag Cnt",
+    "CWE Flag Count",
+    "Pkt Size Avg",
+    "Fwd Seg Size Avg",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Active Std",
+    "Active Max",
+    "Idle Max"
+   ],
+   "k": 25,
+   "ga_val_macroF1": 0.9709,
+   "ga_generations": 24,
+   "ga_source": "seed5"
   },
   "BruteForce": {
    "mi_rank": [
@@ -6590,7 +6654,27 @@
     0.00176,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Duration",
+    "Tot Fwd Pkts",
+    "TotLen Bwd Pkts",
+    "Flow IAT Std",
+    "Bwd IAT Max",
+    "Fwd PSH Flags",
+    "Pkt Len Min",
+    "PSH Flag Cnt",
+    "CWE Flag Count",
+    "ECE Flag Cnt",
+    "Subflow Fwd Byts",
+    "Init Fwd Win Byts",
+    "Idle Mean"
+   ],
+   "k": 14,
+   "ga_val_macroF1": 0.9649,
+   "ga_generations": 60,
+   "ga_source": "seed5"
   },
   "Botnet": {
    "mi_rank": [
@@ -6808,7 +6892,22 @@
     0.00122,
     0.00047,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Duration",
+    "Fwd Pkt Len Max",
+    "Flow IAT Std",
+    "Fwd IAT Min",
+    "Pkt Len Var",
+    "Subflow Bwd Pkts",
+    "Init Fwd Win Byts",
+    "Idle Std"
+   ],
+   "k": 9,
+   "ga_val_macroF1": 0.9611,
+   "ga_generations": 60,
+   "ga_source": "seed5"
   },
   "WebAttack": {
    "mi_rank": [
@@ -7026,7 +7125,20 @@
     0.0029,
     0.00261,
     0.0
-   ]
+   ],
+   "ga": [
+    "Tot Fwd Pkts",
+    "Fwd Pkt Len Std",
+    "Flow IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Init Fwd Win Byts",
+    "Idle Min"
+   ],
+   "k": 7,
+   "ga_val_macroF1": 0.9887,
+   "ga_generations": 52,
+   "ga_source": "seed5"
   }
  },
  "6": {
@@ -7246,7 +7358,21 @@
     0.00027,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Fwd Pkt Len Max",
+    "Flow IAT Mean",
+    "Pkt Len Var",
+    "CWE Flag Count",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Idle Mean"
+   ],
+   "k": 8,
+   "ga_val_macroF1": 0.9728,
+   "ga_generations": 60,
+   "ga_source": "seed6"
   },
   "DDoS": {
    "mi_rank": [
@@ -7464,7 +7590,30 @@
     0.00117,
     0.00069,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Tot Fwd Pkts",
+    "Fwd Pkt Len Mean",
+    "Flow IAT Std",
+    "Fwd IAT Tot",
+    "Fwd Header Len",
+    "Fwd Pkts/s",
+    "Pkt Len Var",
+    "PSH Flag Cnt",
+    "CWE Flag Count",
+    "ECE Flag Cnt",
+    "Pkt Size Avg",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Fwd Act Data Pkts",
+    "Active Mean",
+    "Idle Std"
+   ],
+   "k": 17,
+   "ga_val_macroF1": 0.9703,
+   "ga_generations": 32,
+   "ga_source": "seed6"
   },
   "BruteForce": {
    "mi_rank": [
@@ -7682,7 +7831,34 @@
     0.00157,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Tot Fwd Pkts",
+    "Tot Bwd Pkts",
+    "Fwd Pkt Len Mean",
+    "Flow IAT Min",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Fwd PSH Flags",
+    "Bwd Header Len",
+    "Bwd Pkts/s",
+    "Pkt Len Mean",
+    "FIN Flag Cnt",
+    "RST Flag Cnt",
+    "Down/Up Ratio",
+    "Pkt Size Avg",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Fwd Seg Size Min",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std"
+   ],
+   "k": 21,
+   "ga_val_macroF1": 0.9708,
+   "ga_generations": 37,
+   "ga_source": "seed6"
   },
   "Botnet": {
    "mi_rank": [
@@ -7900,7 +8076,28 @@
     0.00256,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Flow Duration",
+    "TotLen Bwd Pkts",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Bwd IAT Max",
+    "Fwd PSH Flags",
+    "Bwd Pkts/s",
+    "Pkt Len Min",
+    "Pkt Len Mean",
+    "FIN Flag Cnt",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Idle Mean",
+    "Idle Std"
+   ],
+   "k": 15,
+   "ga_val_macroF1": 0.9666,
+   "ga_generations": 40,
+   "ga_source": "seed6"
   },
   "WebAttack": {
    "mi_rank": [
@@ -8118,7 +8315,17 @@
     0.00421,
     0.00021,
     0.0
-   ]
+   ],
+   "ga": [
+    "Flow Duration",
+    "Pkt Len Var",
+    "Subflow Fwd Pkts",
+    "Init Fwd Win Byts"
+   ],
+   "k": 4,
+   "ga_val_macroF1": 0.9993,
+   "ga_generations": 52,
+   "ga_source": "seed6"
   }
  },
  "7": {
@@ -8338,7 +8545,31 @@
     0.0031,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Fwd Pkt Len Max",
+    "Fwd Pkt Len Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Bwd Header Len",
+    "Pkt Len Max",
+    "Pkt Len Mean",
+    "FIN Flag Cnt",
+    "SYN Flag Cnt",
+    "RST Flag Cnt",
+    "URG Flag Cnt",
+    "CWE Flag Count",
+    "Fwd Seg Size Avg",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Active Mean",
+    "Idle Mean"
+   ],
+   "k": 18,
+   "ga_val_macroF1": 0.9845,
+   "ga_generations": 46,
+   "ga_source": "seed7"
   },
   "DDoS": {
    "mi_rank": [
@@ -8556,7 +8787,35 @@
     0.00121,
     0.00035,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Duration",
+    "TotLen Fwd Pkts",
+    "Fwd Pkt Len Min",
+    "Bwd Pkt Len Min",
+    "Flow Byts/s",
+    "Fwd IAT Max",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Fwd URG Flags",
+    "Fwd Header Len",
+    "Bwd Pkts/s",
+    "PSH Flag Cnt",
+    "URG Flag Cnt",
+    "Bwd Seg Size Avg",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Active Mean",
+    "Active Max",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Min"
+   ],
+   "k": 22,
+   "ga_val_macroF1": 0.975,
+   "ga_generations": 21,
+   "ga_source": "seed7"
   },
   "BruteForce": {
    "mi_rank": [
@@ -8774,7 +9033,35 @@
     0.00199,
     0.0006,
     0.00021
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "TotLen Fwd Pkts",
+    "TotLen Bwd Pkts",
+    "Fwd Pkt Len Min",
+    "Fwd Pkt Len Mean",
+    "Flow Pkts/s",
+    "Flow IAT Min",
+    "Fwd IAT Std",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Pkt Len Max",
+    "Pkt Len Mean",
+    "FIN Flag Cnt",
+    "SYN Flag Cnt",
+    "RST Flag Cnt",
+    "Bwd Seg Size Avg",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Active Std",
+    "Active Min"
+   ],
+   "k": 22,
+   "ga_val_macroF1": 0.9617,
+   "ga_generations": 39,
+   "ga_source": "seed7"
   },
   "Botnet": {
    "mi_rank": [
@@ -8992,7 +9279,31 @@
     0.00135,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "TotLen Fwd Pkts",
+    "Fwd Pkt Len Min",
+    "Bwd Pkt Len Max",
+    "Bwd Pkt Len Min",
+    "Flow Pkts/s",
+    "Bwd IAT Std",
+    "Fwd Header Len",
+    "Pkt Len Max",
+    "Pkt Len Mean",
+    "RST Flag Cnt",
+    "ACK Flag Cnt",
+    "Bwd Seg Size Avg",
+    "Subflow Bwd Pkts",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts",
+    "Active Std",
+    "Active Max"
+   ],
+   "k": 18,
+   "ga_val_macroF1": 0.988,
+   "ga_generations": 33,
+   "ga_source": "seed7"
   },
   "WebAttack": {
    "mi_rank": [
@@ -9210,7 +9521,16 @@
     0.00371,
     0.00243,
     0.00226
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Bwd Pkt Len Max",
+    "Init Fwd Win Byts"
+   ],
+   "k": 3,
+   "ga_val_macroF1": 0.9991,
+   "ga_generations": 60,
+   "ga_source": "seed7"
   }
  },
  "8": {
@@ -9430,7 +9750,22 @@
     0.00159,
     0.00146,
     0.00083
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "RST Flag Cnt",
+    "PSH Flag Cnt",
+    "Fwd Seg Size Avg",
+    "Subflow Fwd Byts",
+    "Init Fwd Win Byts",
+    "Idle Mean"
+   ],
+   "k": 9,
+   "ga_val_macroF1": 0.9578,
+   "ga_generations": 60,
+   "ga_source": "seed8"
   },
   "DDoS": {
    "mi_rank": [
@@ -9648,7 +9983,25 @@
     0.00048,
     0.00032,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Protocol",
+    "Bwd Pkt Len Max",
+    "Flow IAT Max",
+    "Bwd IAT Min",
+    "Fwd Header Len",
+    "Bwd Pkts/s",
+    "Pkt Len Std",
+    "Fwd Seg Size Avg",
+    "Init Fwd Win Byts",
+    "Active Min",
+    "Idle Max"
+   ],
+   "k": 12,
+   "ga_val_macroF1": 0.9694,
+   "ga_generations": 60,
+   "ga_source": "seed8"
   },
   "BruteForce": {
    "mi_rank": [
@@ -9866,7 +10219,28 @@
     0.00376,
     0.00295,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Fwd Pkt Len Max",
+    "Bwd Pkt Len Max",
+    "Bwd Pkt Len Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Bwd IAT Tot",
+    "Pkt Len Mean",
+    "Pkt Size Avg",
+    "Subflow Fwd Pkts",
+    "Init Fwd Win Byts",
+    "Fwd Act Data Pkts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Idle Max"
+   ],
+   "k": 15,
+   "ga_val_macroF1": 0.9724,
+   "ga_generations": 45,
+   "ga_source": "seed8"
   },
   "Botnet": {
    "mi_rank": [
@@ -10084,7 +10458,22 @@
     0.00234,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Tot Fwd Pkts",
+    "Bwd Pkt Len Mean",
+    "Flow IAT Mean",
+    "Bwd IAT Min",
+    "RST Flag Cnt",
+    "CWE Flag Count",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts"
+   ],
+   "k": 9,
+   "ga_val_macroF1": 0.9854,
+   "ga_generations": 47,
+   "ga_source": "seed8"
   },
   "WebAttack": {
    "mi_rank": [
@@ -10302,7 +10691,16 @@
     0.00115,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Bwd Pkt Len Max",
+    "Fwd IAT Max",
+    "Init Fwd Win Byts"
+   ],
+   "k": 3,
+   "ga_val_macroF1": 0.997,
+   "ga_generations": 51,
+   "ga_source": "seed8"
   }
  },
  "9": {
@@ -10522,7 +10920,21 @@
     0.00054,
     0.00031,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Byts/s",
+    "Flow Pkts/s",
+    "SYN Flag Cnt",
+    "URG Flag Cnt",
+    "CWE Flag Count",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts"
+   ],
+   "k": 8,
+   "ga_val_macroF1": 0.9851,
+   "ga_generations": 43,
+   "ga_source": "seed9"
   },
   "DDoS": {
    "mi_rank": [
@@ -10740,7 +11152,23 @@
     0.00205,
     0.00017,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Flow Pkts/s",
+    "Fwd IAT Std",
+    "Bwd IAT Tot",
+    "Fwd Header Len",
+    "Fwd Pkts/s",
+    "Pkt Len Std",
+    "Subflow Bwd Pkts",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts"
+   ],
+   "k": 10,
+   "ga_val_macroF1": 0.9858,
+   "ga_generations": 60,
+   "ga_source": "seed9"
   },
   "BruteForce": {
    "mi_rank": [
@@ -10958,7 +11386,31 @@
     0.00291,
     0.00283,
     0.00025
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Protocol",
+    "Fwd Pkt Len Max",
+    "Bwd Pkt Len Max",
+    "Bwd Pkt Len Mean",
+    "Flow Pkts/s",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Fwd PSH Flags",
+    "Fwd Header Len",
+    "Bwd Header Len",
+    "Bwd Pkts/s",
+    "ECE Flag Cnt",
+    "Bwd Seg Size Avg",
+    "Subflow Bwd Byts",
+    "Init Fwd Win Byts",
+    "Fwd Seg Size Min",
+    "Idle Mean"
+   ],
+   "k": 18,
+   "ga_val_macroF1": 0.9714,
+   "ga_generations": 39,
+   "ga_source": "seed9"
   },
   "Botnet": {
    "mi_rank": [
@@ -11176,7 +11628,28 @@
     0.00371,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "TotLen Bwd Pkts",
+    "Fwd Pkt Len Mean",
+    "Fwd IAT Std",
+    "Bwd IAT Mean",
+    "Fwd Pkts/s",
+    "Pkt Len Min",
+    "Pkt Len Max",
+    "Pkt Len Std",
+    "RST Flag Cnt",
+    "CWE Flag Count",
+    "Pkt Size Avg",
+    "Bwd Seg Size Avg",
+    "Init Fwd Win Byts",
+    "Init Bwd Win Byts"
+   ],
+   "k": 15,
+   "ga_val_macroF1": 0.9788,
+   "ga_generations": 37,
+   "ga_source": "seed9"
   },
   "WebAttack": {
    "mi_rank": [
@@ -11394,7 +11867,17 @@
     0.00287,
     0.0,
     0.0
-   ]
+   ],
+   "ga": [
+    "Dst Port",
+    "Bwd Pkt Len Mean",
+    "Fwd Seg Size Avg",
+    "Init Fwd Win Byts"
+   ],
+   "k": 4,
+   "ga_val_macroF1": 0.9996,
+   "ga_generations": 46,
+   "ga_source": "seed9"
   }
  }
 }

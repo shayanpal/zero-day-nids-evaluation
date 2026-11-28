@@ -1,0 +1,97 @@
+{
+ "n_runs": 165,
+ "flips50": 10,
+ "flips30": 17,
+ "median_abs": 0.979999999999992,
+ "mean_abs": 9.807635580494251,
+ "by_ds": {
+  "cic2017i": {
+   "n": 90,
+   "f50": 6
+  },
+  "cic2018": {
+   "n": 75,
+   "f50": 4
+  }
+ },
+ "flip_cases": [
+  {
+   "ds": "cic2017i",
+   "seed": 0,
+   "fam": "Botnet",
+   "ref": 0.0769230769230769,
+   "new": 0.8687782805429864
+  },
+  {
+   "ds": "cic2017i",
+   "seed": 2,
+   "fam": "Botnet",
+   "ref": 0.3484162895927601,
+   "new": 0.995475113122172
+  },
+  {
+   "ds": "cic2017i",
+   "seed": 2,
+   "fam": "Botnet",
+   "ref": 0.3484162895927601,
+   "new": 0.9502262443438914
+  },
+  {
+   "ds": "cic2017i",
+   "seed": 3,
+   "fam": "BruteForce",
+   "ref": 0.091826923076923,
+   "new": 0.8206730769230769
+  },
+  {
+   "ds": "cic2017i",
+   "seed": 3,
+   "fam": "Botnet",
+   "ref": 0.995475113122172,
+   "new": 0.171945701357466
+  },
+  {
+   "ds": "cic2017i",
+   "seed": 4,
+   "fam": "WebAttack",
+   "ref": 1.0,
+   "new": 0.12903225806451613
+  },
+  {
+   "ds": "cic2018",
+   "seed": 2,
+   "fam": "BruteForce",
+   "ref": 0.002,
+   "new": 0.8872
+  },
+  {
+   "ds": "cic2018",
+   "seed": 2,
+   "fam": "BruteForce",
+   "ref": 0.002,
+   "new": 0.7998
+  },
+  {
+   "ds": "cic2018",
+   "seed": 4,
+   "fam": "BruteForce",
+   "ref": 0.0028,
+   "new": 0.8956
+  },
+  {
+   "ds": "cic2018",
+   "seed": 4,
+   "fam": "BruteForce",
+   "ref": 0.0028,
+   "new": 0.9878
+  }
+ ],
+ "cells_spread50": 7,
+ "n_cells": 55,
+ "conflict_ens_corr2018_s0_4": {
+  "n": 55,
+  "f50": 4
+ },
+ "ref_vs_main_cic2017i": 0.0,
+ "ref_vs_main_cic2018": 0.0
+}
