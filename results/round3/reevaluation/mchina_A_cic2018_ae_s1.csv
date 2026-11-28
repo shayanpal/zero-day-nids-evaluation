@@ -1,0 +1,4 @@
+proto,dataset,seed,family,value,n
+A,cic2018,1,Benign_FPR,0.000275,40000
+A,cic2018,1,WebAttack,0.0,254
+A,cic2018,1,Infiltration,0.009299606019685094,71831
