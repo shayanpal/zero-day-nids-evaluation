@@ -1,9 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper."
-title: "Evaluation Choices and Hidden Measurement Errors in Zero-Day Network Intrusion Detection (code and results)"
+title: "How Much of a Zero-Day Detection Rate Is Measurement? Re-evaluating Published Claims and Evaluation Choices in Network Intrusion Detection (code and results)"
 authors:
   - family-names: Kheirabadi
     given-names: Shayan
+    affiliation: "K. N. Toosi University of Technology"
+  - family-names: Mohammadi
+    given-names: Shahriar
+    affiliation: "K. N. Toosi University of Technology"
+  - family-names: Zahedi
+    given-names: Mohammad Hadi
     affiliation: "K. N. Toosi University of Technology"
 license: MIT
 repository-code: "https://github.com/shayanpal/zero-day-nids-evaluation"

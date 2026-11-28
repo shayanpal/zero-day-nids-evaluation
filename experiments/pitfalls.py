@@ -42,6 +42,8 @@ def load_dup(dataset):
         df = df[[c for c in df.columns if not c.startswith("__index_level")]]
         df["Label"] = df["Label"].astype(str).str.strip()
         df["Family"] = df["Label"].map(FAM2017)
+    elif dataset == "cic2017i":   # built by rev_build_data.py (revision)
+        df = pd.read_parquet(os.path.join(HOME, "thesis", "data_rev", "cic2017i_withdup.parquet"))
     else:
         df = pd.read_parquet(os.path.join(HOME, "thesis", "data_2018", "processed", "ids2018_withdup.parquet"))
     unmapped = df.loc[df["Family"].isna(), "Label"].unique().tolist()
